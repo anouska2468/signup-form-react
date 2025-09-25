@@ -1,0 +1,25 @@
+/* src/RegistrationForm.css - OPTION 1 */
+
+/* Import a cool font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* Animated Gradient Background */
+body, html, #root, .app-container {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(315deg, #7f5a83, #0d324d, #764ba2, #667eea);
+    background-size: 400% 400%;
+    animation: moveGradient 15s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes moveGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}

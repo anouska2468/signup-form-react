@@ -1,0 +1,161 @@
+/* src/RegistrationForm.css */
+
+/* Import a cool font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Basic setup and background */
+body, html, #root, .app-container {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(120deg, #f6d365 0%, #fda085 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container for the two-column layout */
+.signup-container {
+    width: 90%;
+    max-width: 1100px;
+    min-height: 700px;
+    background-color: #ffffff;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+    display: flex;
+    overflow: hidden;
+}
+
+/* Left side: Form section */
+.form-section {
+    flex-basis: 50%;
+    padding: 4rem 5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.form-header h2 {
+    font-weight: 600;
+    color: #333;
+}
+
+.form-header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0.5rem 0 1rem 0;
+    color: #1a1a1a;
+}
+
+.form-header .highlight {
+    color: #fda085;
+}
+
+.form-header .info-text {
+    color: #888;
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+}
+
+/* Form elements styling */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #555;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: none;
+    background-color: #f3f4f6;
+    border-radius: 8px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: box-shadow 0.3s;
+}
+
+.form-group input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #fda085;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 0.9rem;
+    background-color: #ff8c6b;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #ff724a;
+}
+
+.signin-link {
+    text-align: center;
+    margin-top: 1.5rem;
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.signin-link a {
+    color: #ff8c6b;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Right side: Illustration section */
+.illustration-section {
+    flex-basis: 50%;
+    background-color: #fff9f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.illustration-section img {
+    max-width: 90%;
+    height: auto;
+}
+
+/* Error and Success states */
+.error-message { color: #e74c3c; font-size: 0.8rem; margin-top: 0.2rem; }
+.success-message { text-align: center; padding: 2rem; }
+.success-message h2 { color: #27ae60; }
+
+/* Responsive Design for mobile */
+@media (max-width: 992px) {
+    .signup-container {
+        flex-direction: column;
+        width: 100%;
+        height: 100vh;
+        border-radius: 0;
+    }
+
+    /* Hide illustration on mobile to save space and focus on the form */
+    .illustration-section {
+        display: none;
+    }
+
+    .form-section {
+        flex-basis: 100%;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 2rem;
+    }
+}
